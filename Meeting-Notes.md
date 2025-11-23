@@ -4,7 +4,8 @@ Meeting Notes
 
 1. Introductions
   * Attendee introductions
-  * Documents discussion
+
+2. Documents discussion
 
 # 2025/09/17
 
