@@ -1,0 +1,79 @@
+Meeting Notes
+
+2025/09/03
+Introductions
+Attendee introductions
+Documents discussion
+
+2025/09/17
+
+(Paul Barrett, Paul Tiede, Will Golay, James McGarry, …)
+
+Data Formats
+UV-FITS
+MS v2
+MS v4
+FITS-IDI: https://www.aips.nrao.edu/FITS-IDI.html
+Mark4
+UV-HDF v5
+ASDM
+HDF5 CHIME also has our own HDF5 visibility container (lol), and we recently decided to deprioritize zarr-based formats in favor of the HDF5 format. 
+GUPPI
+FilterBank
+DIFX file format
+Multiple data format depending type of analysis
+
+Internal Data Structures
+Multiple internal data structures
+
+Action Items
+Prioritize Data Formats, e.g., UV-FITS, MS v2, MS v4, etc.
+Investigate and suggest implementations of internal data structures
+
+2025/10/01
+
+(Paul Barrett, Paul Tiede)
+
+EHT Data Format discussion
+Support multiple formats: initially, UVFITS, FITS-IDI, MSv2, MSv4, ASDF
+Add other formats as needed
+Use a parallel data access format
+e.g., ASDF, schema needed, based on EHT Data Format
+Most metadata can be held in memory
+UV data stored on disk as a struct of arrays
+Separate polarization channels with weights
+Weights
+Statistical weights
+Flagging weights
+Initial functionality
+RFI filtering (lead Paul B)
+Fringe fitting (lead Paul T)
+
+2025/10/15
+
+(Paul Barrett, Andy Sargent, James McGarry)
+
+Initial functionality
+RFI filtering (Paul B, James McG)
+Fringe fitting (Paul T. Andy S.)
+Repository name
+AURIS (Astronomical Utility for Radio Interferometry and Single dish)
+Voting: AURIS 3, RADIOS 1
+Will create repository at JuliaAstro github
+
+2025/10/29
+
+(Paul Barrett, Will Golay, James McGarry, …)
+
+Project status
+RFI
+Fringe fitting
+Status of repository
+Potential projects
+File formats
+Complete MS v2 wrapper
+MS v4 implementation
+ASDM implementation
+Visibility simulator
+
+
