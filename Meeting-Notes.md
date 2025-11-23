@@ -2,32 +2,33 @@ Meeting Notes
 
 # 2025/09/03
 
-* Introductions
-* Attendee introductions
-* Documents discussion
+1. Introductions
+  * Attendee introductions
+  * Documents discussion
 
 # 2025/09/17
 
 (Paul Barrett, Paul Tiede, Will Golay, James McGarry, …)
 
 1. Data Formats:
-* UV-FITS
-* MS v2
-* MS v4
-* FITS-IDI: https://www.aips.nrao.edu/FITS-IDI.html
-* Mark4
-* UV-HDF v5
-* ASDM
-* HDF5 CHIME also has our own HDF5 visibility container (lol), and we recently decided to deprioritize zarr-based formats in favor of the HDF5 format. 
-* GUPPI
-* FilterBank
-* DIFX file format
-* Multiple data format depending type of analysis
+  * UV-FITS
+  * MS v2
+  * MS v4
+  * FITS-IDI: https://www.aips.nrao.edu/FITS-IDI.html
+  * Mark4
+  * UV-HDF v5
+  * ASDM
+  * HDF5 CHIME also has our own HDF5 visibility container (lol), and we recently decided to deprioritize zarr-based formats in favor of the HDF5 format. 
+  * GUPPI
+  * FilterBank
+  * DIFX file format
 
-2. Internal Data Structures
+2. Multiple data format depending type of analysis
+
+3. Internal Data Structures
 * Multiple internal data structures
 
-3. Action Items
+4. Action Items
 * Prioritize Data Formats, e.g., UV-FITS, MS v2, MS v4, etc.
 * Investigate and suggest implementations of internal data structures
 
