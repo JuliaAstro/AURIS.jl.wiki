@@ -82,3 +82,17 @@ Meeting Notes
 # 2025/11/24
 
 (Paul Barrett, ...)
+
+* RFI status and discussion
+
+# 2025/12/10
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+* RFI status and discussion
+  - Sparse smooth spline fitting with the good-and-bad model
+* casascore_jll build issues
+  - Support for latest version needed
+* Hexbin discussion
+  - Conversion of Python code to Julia
+* The need for collaboration
