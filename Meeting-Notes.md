@@ -114,9 +114,18 @@ Meeting Notes
 
 (Paul Barrett)
 
-* Casacore.jl build
-
+* Casacore.jl
+  - Casacore.jl v0.4.0
+  - builds on Julia 1.10-1.12
 * Internal Data Structures
-
+  - Suggest using ASDM format for an initial design
+  - Not MSv2
 * Data Format Packages
-  - ASDM format
+  - ASDM
+    - XML-based format with BLOBs
+    - Better documented
+    - More efficient in terms of memory and performance 
+  - MSv2
+    - Requested documentation on how to parse MSv2 metadata
+
+
