@@ -114,6 +114,9 @@ Meeting Notes
 
 (Paul Barrett)
 
+* CASA Pipeline
+  - Does not automatically calibrate linear polarization
+  - Manual process
 * Casacore.jl
   - Casacore.jl v0.4.0
   - builds on Julia 1.10-1.12
