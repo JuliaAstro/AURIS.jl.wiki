@@ -96,3 +96,27 @@ Meeting Notes
 * Hexbin discussion
   - Conversion of Python code to Julia
 * The need for collaboration
+
+# 2026/01/07
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+# 2026/01/21
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+* RFI Filtering
+  - Some progress
+* Mixed polarization formats
+  - ngVLA feeds will be linear for wide bandpass
+
+# 2026/02/05
+
+(Paul Barrett)
+
+* Casacore.jl build
+
+* Internal Data Structures
+
+* Data Format Packages
+  - ASDM format
