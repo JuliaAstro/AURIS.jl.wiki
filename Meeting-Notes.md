@@ -1,12 +1,16 @@
 Meeting Notes
 
+# 2026/02/19
+
+* Next meeting
+
 # 2026/02/05
 
-(Paul Barrett)
+(Paul Barrett, Will Golay)
 
 * CASA Pipeline
   - Does not automatically calibrate linear polarization
-  - Manual process
+  - Requires modifying pipeline to add calibration step
 * Casacore.jl
   - Casacore.jl v0.4.0
   - builds on Julia 1.10-1.12
