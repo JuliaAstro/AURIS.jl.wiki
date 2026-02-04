@@ -1,11 +1,102 @@
 Meeting Notes
 
-# 2025/09/03
+# 2026/02/05
 
-1. Introductions
-  * Attendee introductions
+(Paul Barrett)
 
-2. Documents discussion
+* CASA Pipeline
+  - Does not automatically calibrate linear polarization
+  - Manual process
+* Casacore.jl
+  - Casacore.jl v0.4.0
+  - builds on Julia 1.10-1.12
+* Internal Data Structures
+  - Suggest using ASDM format for an initial design
+  - Not MSv2
+* Data Format Packages
+  - ASDM
+    - XML-based format with BLOBs
+    - Better documented
+    - More efficient in terms of memory and performance 
+  - MSv2
+    - Requested documentation on how to parse MSv2 metadata# 2026/01/21
+
+# 2026/01/28
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+* RFI Filtering
+  - Some progress
+* Mixed polarization formats
+  - ngVLA feeds will be linear for wide bandpass
+
+# 2026/01/07
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+# 2025/12/10
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+* RFI status and discussion
+  - Sparse smooth spline fitting with the good-and-bad model
+* casascore_jll build issues
+  - Support for latest version needed
+* Hexbin discussion
+  - Conversion of Python code to Julia
+* The need for collaboration
+
+# 2025/11/24
+
+(Paul Barrett, ...)
+
+* RFI status and discussion
+
+# 2025/10/29
+
+(Paul Barrett, Will Golay, James McGarry, …)
+
+1. Project status
+* RFI
+* Fringe fitting
+2. Status of repository
+* Potential projects
+* File formats
+* Complete MS v2 wrapper
+* MS v4 implementation
+* ASDM implementation
+* Visibility simulator
+
+# 2025/10/15
+
+(Paul Barrett, Andy Sargent, James McGarry)
+
+1. Initial functionality
+* RFI filtering (Paul B, James McG)
+* Fringe fitting (Paul T. Andy S.)
+2. Repository name
+* AURIS (Astronomical Utility for Radio Interferometry and Single dish)
+  Voting: AURIS 3, RADIOS 1
+* Will create repository at JuliaAstro github
+
+# 2025/10/01
+
+(Paul Barrett, Paul Tiede)
+
+1. EHT Data Format discussion
+* Support multiple formats: initially, UVFITS, FITS-IDI, MSv2, MSv4, ASDF
+* Add other formats as needed
+* Use a parallel data access format
+  e.g., ASDF, schema needed, based on EHT Data Format
+* Most metadata can be held in memory
+* UV data stored on disk as a struct of arrays
+* Separate polarization channels with weights
+  * Weights
+  * Statistical weights
+  * Flagging weights
+2. Initial functionality
+* RFI filtering (lead Paul B)
+* Fringe fitting (lead Paul T)
 
 # 2025/09/17
 
@@ -33,102 +124,9 @@ Meeting Notes
 * Prioritize Data Formats, e.g., UV-FITS, MS v2, MS v4, etc.
 * Investigate and suggest implementations of internal data structures
 
-# 2025/10/01
+# 2025/09/03
 
-(Paul Barrett, Paul Tiede)
+1. Introductions
+  * Attendee introductions
 
-1. EHT Data Format discussion
-* Support multiple formats: initially, UVFITS, FITS-IDI, MSv2, MSv4, ASDF
-* Add other formats as needed
-* Use a parallel data access format
-  e.g., ASDF, schema needed, based on EHT Data Format
-* Most metadata can be held in memory
-* UV data stored on disk as a struct of arrays
-* Separate polarization channels with weights
-  * Weights
-  * Statistical weights
-  * Flagging weights
-2. Initial functionality
-* RFI filtering (lead Paul B)
-* Fringe fitting (lead Paul T)
-
-# 2025/10/15
-
-(Paul Barrett, Andy Sargent, James McGarry)
-
-1. Initial functionality
-* RFI filtering (Paul B, James McG)
-* Fringe fitting (Paul T. Andy S.)
-2. Repository name
-* AURIS (Astronomical Utility for Radio Interferometry and Single dish)
-  Voting: AURIS 3, RADIOS 1
-* Will create repository at JuliaAstro github
-
-# 2025/10/29
-
-(Paul Barrett, Will Golay, James McGarry, …)
-
-1. Project status
-* RFI
-* Fringe fitting
-2. Status of repository
-* Potential projects
-* File formats
-* Complete MS v2 wrapper
-* MS v4 implementation
-* ASDM implementation
-* Visibility simulator
-
-# 2025/11/24
-
-(Paul Barrett, ...)
-
-* RFI status and discussion
-
-# 2025/12/10
-
-(Paul Barrett, James McGarry, Paul Tiede)
-
-* RFI status and discussion
-  - Sparse smooth spline fitting with the good-and-bad model
-* casascore_jll build issues
-  - Support for latest version needed
-* Hexbin discussion
-  - Conversion of Python code to Julia
-* The need for collaboration
-
-# 2026/01/07
-
-(Paul Barrett, James McGarry, Paul Tiede)
-
-# 2026/01/21
-
-(Paul Barrett, James McGarry, Paul Tiede)
-
-* RFI Filtering
-  - Some progress
-* Mixed polarization formats
-  - ngVLA feeds will be linear for wide bandpass
-
-# 2026/02/05
-
-(Paul Barrett)
-
-* CASA Pipeline
-  - Does not automatically calibrate linear polarization
-  - Manual process
-* Casacore.jl
-  - Casacore.jl v0.4.0
-  - builds on Julia 1.10-1.12
-* Internal Data Structures
-  - Suggest using ASDM format for an initial design
-  - Not MSv2
-* Data Format Packages
-  - ASDM
-    - XML-based format with BLOBs
-    - Better documented
-    - More efficient in terms of memory and performance 
-  - MSv2
-    - Requested documentation on how to parse MSv2 metadata
-
-
+2. Documents discussion
