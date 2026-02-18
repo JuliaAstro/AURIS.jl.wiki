@@ -1,10 +1,13 @@
 Meeting Notes
 
-# 2026/02/19
+# 2026/02/18
 
-* Next meeting
+(Paul Barrett, )
 
-# 2026/02/05
+* Internal Data Structures
+
+
+# 2026/02/04
 
 (Paul Barrett, Will Golay)
 
