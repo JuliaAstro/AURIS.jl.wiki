@@ -2,10 +2,17 @@ Meeting Notes
 
 # 2026/02/18
 
-(Paul Barrett, )
+(Paul Barrett, James McGarry, Will Golay)
 
 * Internal Data Structures
+  - Some progress
 
+* RFI
+  - Some progress
+  - Will be pushed to repo soon
+
+* Claude code
+  - Convert AIPS to Julia
 
 # 2026/02/04
 
