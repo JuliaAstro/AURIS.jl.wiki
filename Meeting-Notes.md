@@ -2,9 +2,13 @@ Meeting Notes
 
 # 2026/03/04
 
-(Paul Barrett, )
+(Paul Barrett, James McGarry, Paul Tiede)
 
-* 
+* RFI
+  - Status update
+
+* Fringe Fitting
+  - Status update
 
 # 2026/02/18
 
