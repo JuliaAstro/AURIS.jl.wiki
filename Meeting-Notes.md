@@ -2,9 +2,15 @@ Meeting Notes
 
 # 2026/03/18
 
-(Paul Barrett)
+(Paul Barrett, James McGarry)
 
-* 
+* RFI
+  - status update
+  - investigate 1D splines optimization (Paul)
+  - 2d spline progress (James)
+
+* Internal Data Structures
+  - brief discussion about access the BLOB data in an XML file
 
 # 2026/03/04
 
