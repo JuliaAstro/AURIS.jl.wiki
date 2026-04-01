@@ -2,7 +2,7 @@ Meeting Notes
 
 # 2026/04/01
 
-(Paul Barrett, James McGarry)
+(Paul Barrett, James McGarry, David McMahon, Paul Tiede)
 
 * RFI
 
