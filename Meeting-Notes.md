@@ -7,13 +7,17 @@ Meeting Notes
 * RFI
 
 * Internal Data Structures
-
   - Initial implementation of UVdata, the correlated data type
     - fields: time, baseline, uvw, frequencies, correlated data, weights
     - dimensions of correlated data and weights: (frequency, polarization, time)
   - UV FITS files
     - FITSFiles.jl does not return data in the UVdata type specification
     - consider implementing a variation of Random Groups that returns data as UVdata type with specified dimensions
+
+* File Formats
+  - FITSFiles.jl for uvfits files
+  - Casacore.jl for Measurement Sets/Tables files
+  - SDMFiles.jl (?) for Science Data Model files
 
 # 2026/03/18
 
