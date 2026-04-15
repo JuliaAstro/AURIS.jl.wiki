@@ -1,10 +1,28 @@
 Meeting Notes
 
+# 2026/04/15
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+* RFI
+  - Update
+
+* Internal Data Structures
+  - F: number of frequencies; B: number of SPW-baselines-integrations; P: number of polarizations
+  - dimensions of frequency: F x B x 1
+  - dimensions of UVW: 1 x B x 3
+  - dimensions of data & weights: F x B x P
+
+* Half Precision Floats Precision
+  - Visibility fitting using Float16 and Float32
+  - Consistent to within 4 significant digits
+
 # 2026/04/01
 
 (Paul Barrett, James McGarry, David McMahon, Paul Tiede)
 
 * RFI
+  - Update
 
 * Internal Data Structures
   - Initial implementation of UVdata, the correlated data type
