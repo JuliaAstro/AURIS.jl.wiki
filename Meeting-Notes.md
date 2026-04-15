@@ -13,9 +13,11 @@ Meeting Notes
   - dimensions of UVW: 1 x B x 3
   - dimensions of data & weights: F x B x P
 
-* Half Precision Floats Precision
+* Half Precision Floats
   - Visibility fitting using Float16 and Float32
-  - Consistent to within 4 significant digits
+  - Precision is consistent to 4 significant digits
+  - Noticeably faster
+  - Recommend as default for VLA and others
 
 # 2026/04/01
 
