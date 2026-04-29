@@ -1,5 +1,16 @@
 Meeting Notes
 
+# 2026/05/29
+
+(Paul Barrett, )
+
+* RFI
+  - Update
+
+* CASA Tables module/package
+  - Initial implementation
+  - Comments on C++ implementation
+
 # 2026/04/15
 
 (Paul Barrett, James McGarry)
