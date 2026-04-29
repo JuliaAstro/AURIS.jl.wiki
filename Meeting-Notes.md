@@ -17,8 +17,9 @@ Meeting Notes
 * FITSFiles
   - Data slicing or chunk PR
 
-* BFFloats
-  - 16 bit float with reduced precision, but larger range
+* bfloat16 or float16
+  - bfloat16 has reduced precision, but larger range that float16
+  - float16 appears adequate for most radio data situations
 
 * AURIS.jl Package structure
   - Start with modules and separate into packages if necessary
