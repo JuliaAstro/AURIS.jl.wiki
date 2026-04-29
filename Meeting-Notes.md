@@ -26,7 +26,9 @@ Meeting Notes
 * Internal Data Structures
   - Provide outline of internal data structures, particularly the correlated data
   - Suggested array structure, indices from left (nearest) to right (furthest)
+    
     correlated-data, frequency, combined baseline-time(1), polarization
+    
     (1) or separate baseline and time
 
 # 2026/04/15
