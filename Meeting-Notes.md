@@ -9,6 +9,9 @@ Meeting Notes
 
 * CASA Tables module/package
   - Initial implementation
+  - Motivation
+    - Performance issues with C++ version
+    - Half-precision floats to reduce memory footprint
   - Comments on C++ implementation
 
 # 2026/04/15
