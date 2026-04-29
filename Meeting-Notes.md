@@ -2,7 +2,7 @@ Meeting Notes
 
 # 2026/05/29
 
-(Paul Barrett, )
+(Paul Barrett, James McGarry, Chris Everett, Paul Tiede)
 
 * RFI
   - Update
@@ -13,6 +13,18 @@ Meeting Notes
     - Performance issues with C++ version
     - Half-precision floats to reduce memory footprint
   - Comments on C++ implementation
+
+* FITSFiles
+  - Data slicing or chunk PR
+
+* BFFloats
+  - 16 bit float with reduced precision, but larger range
+
+* AURIS.jl Package structure
+  - Start with modules and separate into packages if necessary
+
+* Internal Data Structures
+  - Provide outline of internal data structures, particularly the correlated data
 
 # 2026/04/15
 
