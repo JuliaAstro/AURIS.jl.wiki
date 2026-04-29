@@ -25,11 +25,10 @@ Meeting Notes
 
 * Internal Data Structures
   - Provide outline of internal data structures, particularly the correlated data
-  - Suggested array structure, indices from left (nearest) to right (furthest)
+  - Suggested N-dimensional array data structure (indices from left (nearest) to right (furthest))
     
-    correlated-data, frequency, combined baseline-time(1), polarization
-    
-    (1) or separate baseline and time
+    - 4-dimensional: correlated-data, frequency, baseline-time, polarization (MS v2 structure)
+    - 5-dimensional: correlated-data, frequency, baseline, time, polarization (MS v4 structure)
 
 # 2026/04/15
 
