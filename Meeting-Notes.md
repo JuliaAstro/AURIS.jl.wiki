@@ -1,5 +1,15 @@
 Meeting Notes
 
+# 2026/06/13
+
+(Paul Barrett, ...)
+
+* RFI
+  - bicubic sudivision scheme with good-and-bad model
+
+* CASA Tables module/package
+  - update
+
 # 2026/05/29
 
 (Paul Barrett, James McGarry, Chris Everett, Paul Tiede)
