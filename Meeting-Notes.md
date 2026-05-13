@@ -5,7 +5,11 @@ Meeting Notes
 (Paul Barrett, James McGarry, ...)
 
 * RFI
-  - bicubic sudivision scheme with good-and-bad model
+  - Bezier curves with good-and-bad model
+  - bicubic subdivision scheme with good-and-bad model
+  - Kobbelt subdivision scheme
+  - Catmull-Clark subdivision scheme
+  - LOWESS algorithm
 
 * CASA Tables module/package
   - update
