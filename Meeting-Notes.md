@@ -2,7 +2,7 @@ Meeting Notes
 
 # 2026/06/13
 
-(Paul Barrett, ...)
+(Paul Barrett, James McGarry, ...)
 
 * RFI
   - bicubic sudivision scheme with good-and-bad model
