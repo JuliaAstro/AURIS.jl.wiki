@@ -5,7 +5,8 @@ Meeting Notes
 (Paul Barrett, James McGarry, Paul Tiede)
 
 * Project Plan
-  - Date flagging/weighting
+  - Flagging/weighting
+  - Filtering: time, frequency, baseline, etc.
   - Fringe fitting
   - Calibration
   - Visualisation
