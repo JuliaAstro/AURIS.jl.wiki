@@ -1,8 +1,30 @@
 Meeting Notes
 
+# 2026/06/10
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+* Project Plan
+  - Date flagging/weighting
+  - Fringe fitting
+  - Calibration
+  - Visualisation
+
+
+# 2026/05/27
+
+(Paul Barrett, James McGarry, Paul Tiede)
+
+* RFI update
+
+* Data structures update
+
+* File formats update
+
+
 # 2026/06/13
 
-(Paul Barrett, James McGarry, ...)
+(Paul Barrett, James McGarry, Paul Tiede)
 
 * RFI
   - Bezier curves with good-and-bad model
