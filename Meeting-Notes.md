@@ -4,13 +4,23 @@ Meeting Notes
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
-* Project Plan
-  - Flagging/weighting
+* RFI status
+
+* File format status
+  - MSv2
+  - SDM
+  - UVFits
+  - What off-the-shelf packages are available
+
+* Software framework
+  - Strawman sketch
+  - Data structures (necessary, optional)
+  - Flagging/weighting (sum threshold)
   - Filtering: time, frequency, baseline, etc.
   - Fringe fitting
-  - Calibration
+  - Calibration (flux & polarization standards, weather, etc.)
   - Visualisation
-
+  - Supported observatories (listed in order of priority)
 
 # 2026/05/27
 
