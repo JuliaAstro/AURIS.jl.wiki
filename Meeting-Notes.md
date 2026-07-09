@@ -19,6 +19,8 @@ Meeting Notes
     - Developing a fringe fitting
     - VEGOS implementation
       - Tiede to work on VEGOS implementation
+* Future considerations
+  - Use of flux & phase calibrators of contemporaneous VLA SBs to calibrate polarization
 * Discussed coding style
 
 # 2026/06/24
