@@ -8,17 +8,18 @@ Meeting Notes
   - Pushed branches
     - Draft internal data structures
     - SDM reader
+      - uses 16-bit floats & memory-mapping 
     - Sum threshold weighting
   - Request review of branches
   - Discussed McGarry initial implementation
     - Showed comparison between CASA and initial AURIS
     - Resulting processing time ~20 minutes
-  _ Discussed next steps
+  - Discussed next steps
     - Improving SDM reader
     - Developing a fringe fitting
     - VEGOS implementation
       - Tiede to work on VEGOS implementation
-  - Discussed coding style
+* Discussed coding style
 
 # 2026/06/24
 
