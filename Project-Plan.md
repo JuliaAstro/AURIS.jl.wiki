@@ -1,6 +1,4 @@
 
-[Gantt Chart](https://docs.google.com/spreadsheets/d/1agChZB2WTZJVXEBeP_28M1UrusnkqZMohmA-QFthVzA/edit?gid=1115838130#gid=1115838130)
-
 # Internal Data Structure
 
   - Set of internal data types
