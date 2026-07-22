@@ -1,5 +1,17 @@
 Meeting Notes
 
+# 2026/07/22
+
+(Barrett, McGarry)
+
+* Prototype pipeline development
+
+* Tasks
+  - Implement simulator
+  - Implement SDM accessor
+  - Implement per baseline functionality
+
+
 # 2026/07/08
 
 (Barrett, McGarry, Tiede)
