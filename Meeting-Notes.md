@@ -1,8 +1,22 @@
 Meeting Notes
 
-# 2026/07/22
+# 2026/08/05
 
 (Barrett, McGarry)
+
+* News
+  - SDM is meant for data storage, MS2 is meant for data access. Hence, MS4 is meant for data access.
+  - Image analysis apps: Comrade vs Resolve vs ...
+
+* Tasks
+  - Simulator
+  - SDM accessor
+  - Modularize pipeline
+
+
+# 2026/07/22
+
+(Barrett, McGarry, Tiede)
 
 * Prototype pipeline development
 
