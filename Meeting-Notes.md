@@ -2,7 +2,7 @@ Meeting Notes
 
 # 2026/08/05
 
-(Barrett, McGarry)
+(Barrett, McGarry, Tiede)
 
 * News
   - SDM is meant for data storage, MS2 is meant for data access. Hence, MS4 is meant for data access. (Eric Villard)
