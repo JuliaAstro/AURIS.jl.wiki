@@ -13,7 +13,6 @@ Meeting Notes
   - SDM accessor
   - Modularize pipeline
 
-
 # 2026/07/22
 
 (Barrett, McGarry, Tiede)
