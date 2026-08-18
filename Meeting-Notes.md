@@ -1,5 +1,16 @@
 Meeting Notes
 
+# 2026/08/29
+
+(Barrett, McGarry, Tiede)
+
+* VC-Z theorem
+  - Consider using Geometric Algebra (GA) derivation of Van Cittert-Zernicke theorem
+  - Benefits: enables polarization, non-coplanar antennas, linear & circular feeds, wide-fields, & non-Euclidean geometries
+
+* Simulator
+  - Implement initial simulator based on the Python argosim package
+
 # 2026/08/05
 
 (Barrett, McGarry, Tiede)
