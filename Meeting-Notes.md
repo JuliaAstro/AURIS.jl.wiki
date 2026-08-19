@@ -2,7 +2,7 @@ Meeting Notes
 
 # 2026/08/29
 
-(Barrett, McGarry, Tiede)
+(Barrett, McGarry, Tiede, Samaroo)
 
 * VC-Z theorem
   - Consider using Geometric Algebra (GA) derivation of Van Cittert-Zernicke theorem
@@ -10,6 +10,10 @@ Meeting Notes
 
 * Simulator
   - Implement initial simulator based on the Python argosim package
+
+* Dagger
+  - What improvements are necessary for AURIS performance
+  - AURIS internal data structure (4D array: polarization, frequency, time, baseline)
 
 # 2026/08/05
 
