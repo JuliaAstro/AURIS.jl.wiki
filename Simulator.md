@@ -31,3 +31,24 @@
     - Integration
     - Frequency/Channels
     - Polarization
+
+# Project Plan
+
+  - Implement initial observation type
+    - scan
+    - frequency band
+
+  - Implement initial interferometer type
+    - VLA
+
+  - Implement initial correlator type
+    - integration time
+    - spectral-windows/channels
+    - polarization
+      - circular
+      - linear
+    - noise
+
+  - Generate visibility data
+    - visibility type
+    - write SDM format
