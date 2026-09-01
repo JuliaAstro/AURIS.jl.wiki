@@ -1,6 +1,30 @@
 Meeting Notes
 
-# 2026/08/29
+# 2026-09-02
+
+(Barrett, McGarry, Tiede)
+
+* Data file access
+  - SDM package, initial implementation
+    - SDMDataSet fields
+    - ArrayTime, Interval, generic implementations needed
+  - MSv2 package, initial implementation being developed
+  - MSv4 package, future implementation
+  - UVFITS interface, future implementation
+
+* Internal Data Structures
+  - Data structures (types), required fields common to SDM, MSv2, MSv4, UVFITS tables
+  - Optional data format fields for specific table formats
+    - E.g., SDM tags and entities
+  - Generic constructors needed
+  - Specific 
+
+* Simulator
+  - Table constructors needed
+  - Observatories, initial set, e.g., VLA, ALMA, ...
+  - Internal data structures, basic set needed
+
+# 2026-08-29
 
 (Barrett, McGarry, Tiede, Samaroo)
 
@@ -15,7 +39,7 @@ Meeting Notes
   - What improvements are necessary for AURIS performance
   - AURIS internal data structure (4D array: polarization, frequency, time, baseline)
 
-# 2026/08/05
+# 2026-08-05
 
 (Barrett, McGarry, Tiede)
 
@@ -28,7 +52,7 @@ Meeting Notes
   - SDM accessor
   - Modularize pipeline
 
-# 2026/07/22
+# 2026-07-22
 
 (Barrett, McGarry, Tiede)
 
@@ -40,7 +64,7 @@ Meeting Notes
   - Implement per baseline functionality
 
 
-# 2026/07/08
+# 2026-07-08
 
 (Barrett, McGarry, Tiede)
 
@@ -63,7 +87,7 @@ Meeting Notes
   - Use of flux & phase calibrators of contemporaneous VLA SBs to calibrate polarization
 * Discussed coding style
 
-# 2026/06/24
+# 2026-06-24
 
 (Barrett, McGarry)
 
@@ -73,7 +97,7 @@ Meeting Notes
     - SDM reader
     - Sum threshold weighting
 
-# 2026/06/10
+# 2026-06-10
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
@@ -95,7 +119,7 @@ Meeting Notes
   - Visualisation
   - Supported observatories (listed in order of priority)
 
-# 2026/05/27
+# 2026-05-27
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
@@ -106,7 +130,7 @@ Meeting Notes
 * File formats update
 
 
-# 2026/06/13
+# 2026-06-13
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
@@ -120,7 +144,7 @@ Meeting Notes
 * CASA Tables module/package
   - update
 
-# 2026/05/29
+# 2026-05-29
 
 (Paul Barrett, James McGarry, Chris Everett, Paul Tiede)
 
@@ -151,7 +175,7 @@ Meeting Notes
     - 4-dimensional: correlated-data, frequency, baseline-time, polarization (MS v2 structure)
     - 5-dimensional: correlated-data, frequency, baseline, time, polarization (MS v4 structure)
 
-# 2026/04/15
+# 2026-04-15
 
 (Paul Barrett, James McGarry)
 
@@ -170,7 +194,7 @@ Meeting Notes
   - Noticeably faster
   - Recommend as default for VLA and others
 
-# 2026/04/01
+# 2026-04-01
 
 (Paul Barrett, James McGarry, David McMahon, Paul Tiede)
 
@@ -190,7 +214,7 @@ Meeting Notes
   - Casacore.jl for Measurement Sets/Tables files
   - SDMFiles.jl (?) for Science Data Model files
 
-# 2026/03/18
+# 2026-03-18
 
 (Paul Barrett, James McGarry)
 
@@ -202,7 +226,7 @@ Meeting Notes
 * Internal Data Structures
   - brief discussion about access the BLOB data in an XML file
 
-# 2026/03/04
+# 2026-03-04
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
@@ -212,7 +236,7 @@ Meeting Notes
 * Fringe Fitting
   - Status update
 
-# 2026/02/18
+# 2026-02-18
 
 (Paul Barrett, James McGarry, Will Golay)
 
@@ -226,7 +250,7 @@ Meeting Notes
 * Claude code
   - Convert AIPS to Julia
 
-# 2026/02/04
+# 2026-02-04
 
 (Paul Barrett, Will Golay)
 
@@ -247,7 +271,7 @@ Meeting Notes
   - MSv2
     - Requested documentation on how to parse MSv2 metadata# 2026/01/21
 
-# 2026/01/28
+# 2026-01-28
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
@@ -256,11 +280,11 @@ Meeting Notes
 * Mixed polarization formats
   - ngVLA feeds will be linear for wide bandpass
 
-# 2026/01/07
+# 2026-01-07
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
-# 2025/12/10
+# 2025-12-10
 
 (Paul Barrett, James McGarry, Paul Tiede)
 
@@ -272,13 +296,13 @@ Meeting Notes
   - Conversion of Python code to Julia
 * The need for collaboration
 
-# 2025/11/24
+# 2025-11-24
 
 (Paul Barrett, ...)
 
 * RFI status and discussion
 
-# 2025/10/29
+# 2025-10-29
 
 (Paul Barrett, Will Golay, James McGarry, …)
 
@@ -293,7 +317,7 @@ Meeting Notes
 * ASDM implementation
 * Visibility simulator
 
-# 2025/10/15
+# 2025-10-15
 
 (Paul Barrett, Andy Sargent, James McGarry)
 
@@ -305,7 +329,7 @@ Meeting Notes
   Voting: AURIS 3, RADIOS 1
 * Will create repository at JuliaAstro github
 
-# 2025/10/01
+# 2025-10-01
 
 (Paul Barrett, Paul Tiede)
 
@@ -324,7 +348,7 @@ Meeting Notes
 * RFI filtering (lead Paul B)
 * Fringe fitting (lead Paul T)
 
-# 2025/09/17
+# 2025-09-17
 
 (Paul Barrett, Paul Tiede, Will Golay, James McGarry, …)
 
@@ -350,7 +374,7 @@ Meeting Notes
 * Prioritize Data Formats, e.g., UV-FITS, MS v2, MS v4, etc.
 * Investigate and suggest implementations of internal data structures
 
-# 2025/09/03
+# 2025-09-03
 
 1. Introductions
   * Attendee introductions
