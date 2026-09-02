@@ -24,6 +24,11 @@ Meeting Notes
   - Observatories, initial set, e.g., VLA, ALMA, ...
   - Internal data structures, basic set needed
 
+* Calibration Results
+  - How to propagate to other tasks
+  - What to propagate.
+    - Delays, fluxes, etc.
+
 # 2026-08-29
 
 (Barrett, McGarry, Tiede, Samaroo)
