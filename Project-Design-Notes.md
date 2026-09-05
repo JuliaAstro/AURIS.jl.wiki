@@ -1,7 +1,7 @@
 
 # Internal Data Structure
 
-  [Radio Interferometry Data Formats: A Structural Comparison]()
+  [Radio Interferometry Data Formats: A Structural Comparison](https://github.com/JuliaAstro/AURIS.jl/wiki/Radio-Interferometry-Data-Formats:-A-Structural-Comparison)
 
 # Data Access
 
