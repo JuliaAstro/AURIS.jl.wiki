@@ -1,7 +1,7 @@
 
 # Internal Data Structure
 
-  - Set of internal data types
+  [Radio Interferometry Data Formats: A Structural Comparison]()
 
 # Data Access
 
