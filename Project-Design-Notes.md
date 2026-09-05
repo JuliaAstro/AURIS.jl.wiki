@@ -10,7 +10,7 @@
   1. ASDM (ALMA SDM)
   2. UVFITS
   3. MSv2
-  4. XRADIO
+  4. MVv4/XRADIO
 
 # Radio Frequency Interference (RFI)
 
