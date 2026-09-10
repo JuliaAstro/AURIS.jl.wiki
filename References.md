@@ -1,1 +1,1 @@
-The Expanded Very Large Array 
+[The Expanded Very Large Array](https://arxiv.org/pdf/0909.1585): provides a description of the VLA's design.
