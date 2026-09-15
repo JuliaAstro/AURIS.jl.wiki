@@ -1,5 +1,11 @@
 Meeting Notes
 
+# 2026-09-16
+
+(Barreett, McGarry, Tiede)
+
+* Data file access
+
 # 2026-09-02
 
 (Barrett, McGarry, Tiede)
