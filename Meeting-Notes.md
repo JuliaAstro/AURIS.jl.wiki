@@ -2,9 +2,24 @@ Meeting Notes
 
 # 2026-09-16
 
-(Barreett, McGarry, Tiede)
+(Barrett, McGarry)
 
 * Data file access
+  - MSv2 package
+    - Still under development
+    - Tables & IO have been checked for bug and missing features, needs one more pass
+    - Data-managers need checking for bugs & features
+    - TaQL, functions, measures have been partially checked for bugs & features
+    - Should the package be split into multiple associated packages, e.g., tables, IO, and data-managers in one package, TaQl in another, etc.?
+
+* Internal data structures
+  - A comparison of the various data format data structures has been performed and add to the Wiki
+  - A draft set of data structures needs to be implemented based on the above comparison
+
+* VLA simulation pipeline
+  - Assumes no RFI and no delays
+  - Implementing polarization calibration
+  - Ability to use multiple image processing algorithms, e.g., Hogbom, Comrade, etc.
 
 # 2026-09-02
 
