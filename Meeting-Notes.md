@@ -1,5 +1,28 @@
 Meeting Notes
 
+# 2026-09-30
+
+(Barrett, McGarry, Tiede)
+
+* Data file access
+  - MSv2
+    - Sweep of all files nearly complete
+    - Massive test suite as a result of sweeps
+    - Several bugs found in Casacore and divergent behaviour
+  - XRadio
+    - Comparison/sweep with Zarr/Xarray version
+  - UFVITS
+    - FITSFiles improvements should begin soon
+
+* Internal data structures
+  - Implementation should begin soon
+
+* VLA simulation pipeline
+  - Status?
+
+* NSF proposal
+  - Interest?
+
 # 2026-09-16
 
 (Barrett, McGarry)
