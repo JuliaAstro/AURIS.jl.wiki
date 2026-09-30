@@ -18,10 +18,15 @@ Meeting Notes
   - Implementation should begin soon
 
 * VLA simulation pipeline
-  - Status?
+  - simulate data
+  - output to UVFITS
+  - run pipeline
+  - compare CLEAN and Comrade
 
 * NSF proposal
-  - Interest?
+  - Initiate proposal
+  - Use Visfit proposal from 3 years ago as basis
+  - As a final product, generate VLASS Stokes images 
 
 # 2026-09-16
 
