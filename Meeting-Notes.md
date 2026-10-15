@@ -1,10 +1,28 @@
 Meeting Notes
 
+# 2026-10-14
+
+(Barrett, McGarry)
+
+* Data Format
+  - MSv2
+    - Sweeps nearly complete
+  - XRadio
+    - Continued developement
+
+* Internal Data Structure
+  - Still discussing best desing
+  - Parametric structures for different functionality a possibility
+
+* VLA Simulation Pipeline
+  - Continued development of multiscale, multifrequency CLEAN
+  - Mosaicking development
+
 # 2026-09-30
 
 (Barrett, McGarry, Tiede)
 
-* Data file access
+* Data Format
   - MSv2
     - Sweep of all files nearly complete
     - Massive test suite as a result of sweeps
@@ -14,16 +32,16 @@ Meeting Notes
   - UFVITS
     - FITSFiles improvements should begin soon
 
-* Internal data structures
+* Internal Data Structure
   - Implementation should begin soon
 
-* VLA simulation pipeline
+* VLA Simulation Pipeline
   - simulate data
   - output to UVFITS
   - run pipeline
   - compare CLEAN and Comrade
 
-* NSF proposal
+* NSF Proposal
   - Initiate proposal
   - Use Visfit proposal from 3 years ago as basis
   - As a final product, generate VLASS Stokes images 
