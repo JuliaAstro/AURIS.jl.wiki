@@ -1,5 +1,21 @@
 Meeting Notes
 
+# 2026-11-25
+
+(Barrett, McGarry, Tiede)
+
+* Data Formats
+  - FITSFiles improvements in development
+
+* Internal Data Structures
+
+* VLA Pipeline and Simulation
+
+* NSF MSP Proposal
+  - NRAO is interested
+  - Project plan and Gantt chart
+  - Submission date to be specified
+
 # 2026-10-14
 
 (Barrett, McGarry)
