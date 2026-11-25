@@ -6,15 +6,23 @@ Meeting Notes
 
 * Data Formats
   - FITSFiles improvements in development
+    - Next release intended to be much more complete
+  - MeasurementSets PRs (convert to issues)
+    - Problems with LOFAR data
+    - Problems with old VLA data intents
 
 * Internal Data Structures
+  - Base initial data structure on XRadio format
+  - Use multiple formats, if necessary
 
 * VLA Pipeline and Simulation
+  - Goal is to keep interface and design as simple as possible
+    - May not fully apply to VLBI data
 
 * NSF MSP Proposal
   - NRAO is interested
   - Project plan and Gantt chart
-  - Submission date to be specified
+  - Submission date to be specified (nominal date: Feb 15)
 
 # 2026-10-14
 
