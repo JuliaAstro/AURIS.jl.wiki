@@ -1,5 +1,17 @@
 Meeting Notes
 
+# 2026-12-09
+
+(Barrett, McGarry, Tiede)
+
+* Data Formats
+  - FITSFiles.jl nearing v0.9.0 release
+
+* Internal Data Structures
+
+* NSF MSP Proposal
+  - VLASS test
+
 # 2026-11-25
 
 (Barrett, McGarry, Tiede)
