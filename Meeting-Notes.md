@@ -1,5 +1,13 @@
 Meeting Notes
 
+# 2016-12-23
+
+(Barrett, McGarry)
+
+* Pipeline
+  - Plan
+  - Implementation
+
 # 2026-12-09
 
 (Barrett, McGarry, Tiede)
